@@ -12,7 +12,9 @@ _Last updated: 2026-09-11_
 
 ## Active construction
 
-- Build researcher profiles around progressive question pathways.
+- Build broad-question hubs that open into multiple perspectives rather than implying a single answer.
+- Treat researcher profiles as distinctive routes through those questions, not as owners of the questions.
+- Connect perspectives through their differing predictions, shared evidence, and possible discriminating tests.
 - Create complete experiment-level analyses for each article.
 - Preserve accessible PDF records and version information.
 - Establish linked global and local thought histories.
@@ -27,4 +29,4 @@ _Last updated: 2026-09-11_
 
 ## Next structural milestone
 
-Pilot the system with one researcher and one article before scaling it across the full library.
+Use the broad question "How does behavior come together?" to pilot the complete path from multiple perspectives to one researcher and one article before scaling it across the library.

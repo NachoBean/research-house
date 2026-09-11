@@ -12,7 +12,9 @@ A private, living research environment for building expert knowledge, preserving
 
 ## Governing principle
 
-The organizing unit is the **question**, not merely the paper. Broad questions provide an accessible entrance. Increasingly precise questions lead toward study designs, samples, analyses, effect sizes, interpretations, confounds, and unresolved evidence.
+The public entrance is the **broad question**, not merely the paper or researcher. Each question should open into multiple perspectives before narrowing toward individual research programs and studies. Increasingly precise questions then lead toward study designs, samples, analyses, effect sizes, interpretations, confounds, and unresolved evidence.
+
+The intended path is: **broad question → observable phenomenon → multiple perspectives → researchers → experiments → evidential limits and open questions**. Visitors may also enter through a researcher or method and move across the same network.
 
 Read [Knowledge Rules](knowledge-rules.md) before adding substantive analysis. Source claims, expert-level synthesis, Jake's thoughts, and Codex contributions must remain visibly distinct.
 

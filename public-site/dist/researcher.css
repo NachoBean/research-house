@@ -9,6 +9,9 @@
 .profile { max-width: 800px; }
 .profile-header { padding-bottom: 4rem; }
 .profile-header h1 { font-size: clamp(3.5rem, 7vw, 6.7rem); }
+.profile-header .eyebrow a { color: inherit; text-underline-offset: 3px; }
+.perspective-note { display: grid; grid-template-columns: 170px 1fr; gap: 1.2rem; margin-top: 2rem; padding: 1.2rem; border-left: 4px solid var(--gold); background: var(--white); color: var(--ink-soft); }
+.perspective-note strong { color: var(--blue-dark); }
 .question-level { padding: 3.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: 100px; }
 .question-level h2 { max-width: 740px; margin-bottom: 1.4rem; }
 .question-level > p:not(.level-label):not(.citation) { max-width: 720px; color: var(--ink-soft); }
@@ -33,6 +36,7 @@
   .researcher-page { grid-template-columns: 1fr; gap: 1rem; }
   .pathway { position: static; display: none; }
   .profile-header { padding-top: 1rem; }
+  .perspective-note { grid-template-columns: 1fr; gap: .35rem; }
   .evidence-grid { grid-template-columns: 1fr; }
   .access-box { grid-template-columns: 1fr; }
 }
