@@ -41,13 +41,13 @@ How does organized behavior develop?
 
 | Article | Question served | PDF status | Analysis status |
 |---|---|---|---|
-| Smith, Thelen, Titzer, and McLin (1999), *Knowing in the Context of Acting* | What produces the A-not-B error? | Local PDF available; repository access record pending | Not started |
-| Spencer, Smith, and Thelen (2001), *Tests of a Dynamic Systems Account of the A-not-B Error* | How does prior experience shape reaching? | Local PDF available; repository access record pending | Not started |
-| Spencer et al. (2006), *Moving Toward a Grand Theory of Development* | What broader developmental framework follows from this work? | Local PDF available; repository access record pending | Not started |
+| [Smith, Thelen, Titzer, and McLin (1999), *Knowing in the Context of Acting*](articles/1999-knowing-in-the-context-of-acting.md) | What produces the A-not-B error? | Private local copy; DOI linked; redistribution rights not established | Pilot analysis complete |
+| Spencer, Smith, and Thelen (2001), *Tests of a Dynamic Systems Account of the A-not-B Error* | How does prior experience shape reaching? | Local PDF available; access record pending | Not started |
+| Spencer et al. (2006), *Moving Toward a Grand Theory of Development* | What broader developmental framework follows from this work? | Local PDF available; access record pending | Not started |
 
 ## Local archive location
 
-The currently collected PDFs remain in the external research archive under the Esther Thelen researcher folder. They have not yet been uploaded to GitHub.
+The currently collected PDFs remain in the external research archive under the Esther Thelen researcher folder. They have not been uploaded to GitHub. See the [PDF access policy](../pdf-access-policy.md).
 
 ## Open questions
 
