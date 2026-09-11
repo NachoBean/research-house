@@ -19,3 +19,9 @@ Read [Knowledge Rules](knowledge-rules.md) before adding substantive analysis. S
 ## Current stage
 
 The repository is private and in its structural phase. The first pilot researcher is [Esther Thelen](expert-library/esther-thelen/README.md). No private working notes or copyrighted PDFs have been published.
+
+## Website preview
+
+The curated visitor-facing prototype lives in [`public-site/dist`](public-site/dist). On Windows, double-click `Preview_Research_House.bat` to open a local preview; closing the terminal window stops it.
+
+Only `public-site/dist` is eligible for a future public deployment. The repository root and all research-working directories remain backstage. See [Publication Boundary](PUBLICATION_BOUNDARY.md).
